@@ -1,0 +1,3 @@
+Gérer les erreurs des verif de certificat et signature !! avec valeur de retour mieux pour les fonctions appelantes 
+Faire une table d'association pour tous les pairs présent sur le serveur ?
+Actuellement nous sommes dans une version très séquentielle, il faudrait faire quelque chose parallèle (routine en go par exemple)
